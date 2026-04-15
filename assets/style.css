@@ -1,0 +1,321 @@
+/* Reset dasar untuk menghilangkan margin dan padding bawaan */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+/* Tampilan dasar body dan background utama halaman */
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(to right, #74ebd5, #ACB6E5);
+}
+
+
+/* Container utama untuk halaman dashboard */
+.container {
+    width: 1000px;
+    max-width: 95%;
+    margin: 40px auto;
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+
+/* Container khusus halaman login*/
+.login-container {
+    width: 350px;
+    margin: 100px auto;
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+    text-align: center;
+}
+
+/* Container khusus halaman register */
+.register-container {
+    width: 400px;
+    margin: 80px auto;
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+    text-align: center;
+}
+
+
+/* Header untuk judul dan tombol logout */
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+
+/* Pengaturan teks judul */
+h2 {
+    color: #333;
+}
+
+h3 {
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+
+/* Form input data */
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+
+/* Input, select, dan textarea */
+input,
+select,
+textarea {
+    padding: 12px;
+    border-radius: 8px;
+    border: 1px solid #060505;
+    outline: none;
+    font-size: 14px;
+}
+
+textarea {
+    resize: none;
+    height: 100px;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    border-color: #C0E1D2;
+}
+
+
+/* Tombol utama */
+button {
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    background: #C0E1D2;
+    color: black;
+    cursor: pointer;
+    font-weight: bold;
+    font-size: 15px;
+    margin-top: 10px;
+}
+
+button:hover {
+    background: #C0E1D2;
+}
+
+
+/* Link ke halaman register */
+.register-link {
+    margin-top: 10px;
+    font-size: 14px;
+}
+
+.register-link a {
+    color: #C0E1D2;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+
+/* Layout kanban board */
+.board {
+    display: flex;
+    gap: 15px;
+    margin-top: 20px;
+    margin-bottom: 25px;
+}
+
+.column {
+    flex: 1;
+    background: #f4f4f4;
+    padding: 12px;
+    border-radius: 10px;
+}
+
+
+/* Card untuk setiap tugas */
+.card {
+    background: white;
+    padding: 12px;
+    margin-bottom: 10px;
+    border-radius: 8px;
+    box-shadow: 0 3px 6px rgba(0,0,0,0.1);
+    transition: 0.2s;
+}
+
+.card:hover {
+    transform: scale(1.02);
+}
+
+.card p {
+    font-size: 13px;
+    color: #555;
+}
+
+.card small {
+    font-size: 11px;
+    color: #888;
+}
+
+
+/* Tampilan tombol file (lihat) */
+.file {
+    margin-top: 8px;
+}
+
+.file a {
+    display: inline-block;
+    padding: 4px 7px;
+    border-radius: 5px;
+    font-size: 12px;
+    margin-right: 5px;
+    text-decoration: none;
+    color: black;
+}
+
+.file a:first-child {
+    background: #3498db;
+}
+
+/* file view */
+.file a:last-child {
+    background: #C0E1D2;
+}
+
+
+/* Tombol aksi pada card */
+.aksi {
+    text-align: right;
+    margin-top: 5px;
+}
+
+.aksi a {
+    background: #e9f4ef;
+    color: black;
+    padding: 4px 7px;
+    border-radius: 5px;
+    font-size: 12px;
+    margin-left: 5px;
+    text-decoration: none;
+}
+
+.aksi a:first-child {
+    background: #999;
+}
+
+
+/* Tabel data tugas */
+table {
+    width: 80%;
+    margin: 20px auto;
+}
+
+table th {
+    background: #C0E1D2;
+    color: black;
+}
+
+table th,
+table td {
+    padding: 12px;
+    text-align: center;
+}
+
+table tr:nth-child(even) {
+    background: #f2f2f2;
+}
+
+table tr:hover {
+    background: #f6fcf7;
+}
+
+
+/* Warna status tugas */
+.status-open {
+    color: red;
+    font-weight: bold;
+}
+
+.status-progress {
+    color: orange;
+    font-weight: bold;
+}
+
+.status-done {
+    color: green;
+    font-weight: bold;
+}
+
+
+/* Penanda deadline yang sudah lewat */
+.deadline-lewat {
+    color: red;
+    font-weight: bold;
+}
+
+
+/* Tombol aksi di tabel */
+td a {
+    display: inline-block;
+    padding: 5px 8px;
+    border-radius: 5px;
+    color: black;
+    font-size: 12px;
+    margin: 2px;
+    text-decoration: none;
+}
+
+a.edit {
+    background: #C0E1D2;
+}
+
+a.hapus {
+    background: #DC9B9B;
+}
+
+
+/* Tombol logout */
+.logout {
+    background: #333;
+    color: white;
+    padding: 8px 12px;
+    border-radius: 6px;
+    text-decoration: none;
+}
+
+.logout:hover {
+    background: #ff4d4d;
+}
+
+
+/* Responsive untuk layar kecil */
+@media (max-width: 700px) {
+
+    .container {
+        width: 95%;
+    }
+
+    .login-container {
+        width: 90%;
+        margin: 60px auto;
+    }
+
+    .board {
+        flex-direction: column;
+    }
+
+}
